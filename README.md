@@ -67,6 +67,10 @@ The app is served from a `fridatal` sub-path: `<base href>` in [`wwwroot/index.h
 - **Sounds:** edit the notes in `sounds.js`. Browsers only allow sound after the
   first tap, which the game always has before a sound plays.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
